@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "737218118328",
+    "firebase_url": "https://driver-app-3d44c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "driver-app-3d44c",
+    "storage_bucket": "driver-app-3d44c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737218118328:android:67468900b9b1a14122ea4d",
+        "android_client_info": {
+          "package_name": "com.example.driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKrtd-WrIxDDcsNJCOwxho4VTg6pM70vw"
+        },
+        {
+          "current_key": "AIzaSyA4efhfqRPEj5smeoDs3z8iqzPPxFNWpXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737218118328:android:38eb223ca243920c22ea4d",
+        "android_client_info": {
+          "package_name": "com.example.user_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKrtd-WrIxDDcsNJCOwxho4VTg6pM70vw"
+        },
+        {
+          "current_key": "AIzaSyA4efhfqRPEj5smeoDs3z8iqzPPxFNWpXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
